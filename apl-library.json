@@ -1,20 +1,20 @@
 {
-  "name": "tile_image_grid",
-  "package": "tile-image-grid",
-  "version": "1.0.0",
-  "title": "مكتبة tile_image_grid — مكتبة tile_image_grid للغة APL للغة APL",
-  "description": "مكتبة tile_image_grid للغة APL. كلمات عربية للغة APL تلف حزمة tile_image_grid.",
-  "entry": "tile_image_grid_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tile-image-grid"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tile_image_grid"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tile_image_grid"
+ "name": "tile_image_grid",
+ "package": "tile-image-grid",
+ "version": "1.0.0",
+ "title": "مكتبة tile_image_grid للغة APL",
+ "description": "مكتبة tile_image_grid للغة APL. كلمات عربية للغة APL تلف حزمة tile_image_grid.",
+ "entry": "tile_image_grid_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tile-image-grid"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tile_image_grid"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tile_image_grid"
 }
