@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة tile_image_grid للغة APL
 
 مكتبة tile_image_grid للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tile_image_grid`.
